@@ -413,7 +413,7 @@ class _OverrideSection extends StatelessWidget {
     return ExpansionTile(
       tilePadding: EdgeInsets.zero,
       childrenPadding: const EdgeInsets.only(bottom: 8),
-      title: const Text('Override the interval or due date'),
+      title: const Text('Override the due date'),
       subtitle: Text(
           'Use the date on your certificate if it differs from the rule.',
           style: theme.textTheme.bodySmall),
