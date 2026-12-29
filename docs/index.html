@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>Hardware &amp; building-material counter biller · Open MSME</title>
+<meta name="description" content="Free offline Android and iOS app for hardware, sanitaryware, electrical and building-material shops. Bills one ticket that mixes pieces, metres, kilos and bundles — with slab and bundle rates, cut charges and returns — and tracks when each weighing and measuring instrument is due for Legal Metrology reverification. All data stays on the device.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Hardware &amp; building-material counter biller">
+<meta property="og:description" content="Bill pieces, metres, kilos and bundles on one ticket — slab and bundle rates, cut charges and returns — offline, on the shop's own phone.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">counter biller</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Retail &amp; building material · India + Philippines</div>
+      <h1>Hardware &amp; building-material counter biller</h1>
+      <p class="lede">One customer buys four pipes, six-and-a-half metres of wire, two-and-a-quarter kilos of nails and a bundle of conduit &mdash; and wants a cut charge on the pipe. A generic till forces it all into &ldquo;units&rdquo;, so the counter bills on paper and the margin blurs. This app bills each line in its own unit, adds slab and bundle rates, handles cuts and returns, and keeps the whole price list searchable by its local name.</p>
+      <div class="who">
+        <span class="pill">Hardware, sanitaryware, electrical and building-material shops</span>
+        <span class="pill reg">On-device only</span>
+        <span class="pill reg">No account</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p>It is a counter till built for a shop where the same ticket mixes units. Every item in the price list carries its own selling <strong>unit</strong> &mdash; piece, metre, kilogram or bundle &mdash; and its own rate. A line is a quantity in that unit, and the bill adds them up without ever pretending a metre is a piece.</p>
+        <p>The rate can be a single price or a set of <strong>quantity slabs</strong>: &ldquo;₹120 a kilo, ₹110 from ten kilos, ₹100 from fifty&rdquo;. The slab is an <strong>all-units</strong> slab, the way a hardware shop quotes it &mdash; past the break, the <em>whole</em> quantity is billed at the lower rate &mdash; and the bill shows which slab it used, so nobody has to wonder. A bundle is billed per bundle; if you note how many pieces a bundle holds it is shown for reference and never silently converted.</p>
+        <p>It handles the things a paper bill handles: a <strong>cut-to-size charge</strong> added to a line, and a <strong>return</strong> as its own line that subtracts. When the bill is right you finalise it: it gets a number and goes into the register. A finalised bill is a receipt, so it is <strong>never edited or deleted</strong> &mdash; to fix one you record a correction, a new bill that replaces it, and the register keeps both.</p>
+        <p>Because a hardware shop sells by weight and length, it also keeps a <strong>weights-and-measures</strong> list: each scale, balance, weight, measure and tape, and when each is next due for reverification under the Legal Metrology rules. It shows the rule and the date and leaves the verdict to you; it never declares anything &ldquo;compliant&rdquo;.</p>
+
+        <h2>Who it&rsquo;s for</h2>
+        <p>Hardware, sanitaryware, electrical and building-material shops in India and the Philippines that sell by piece, length, weight and cut-to-size, and who keep that on paper because a generic POS cannot hold mixed units at the speed of the counter.</p>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>Add your items once, each with its unit and rate (single or slab). Give a local name so staff can find it fast.</li>
+          <li>At the counter, tap <strong>Add item</strong>, search by name or local name, and pick the line.</li>
+          <li>Enter the quantity in that item&rsquo;s unit. The app shows the rate that applies, the slab if one does, and the line total before you add it.</li>
+          <li>Mark a line a <strong>return</strong> to subtract it, or add a <strong>cutting charge</strong> to a sale line.</li>
+          <li><strong>Finalise</strong> the bill. It gets a number, goes into the register, and the day&rsquo;s and the running total add themselves up.</li>
+          <li>Copy the receipt to hand over. To correct a recorded bill, open it and record a correction &mdash; the original is kept, struck through.</li>
+        </ol>
+
+        <h2>A worked example</h2>
+        <p><em>Made-up numbers, to show the shape &mdash; your own rates will differ.</em> One ticket:</p>
+<pre tabindex="0"><code>PVC pipe 1/2"      6.5 m  x ₹45 per metre            = ₹292.50
+  + cutting                                          = ₹312.50
+Wire nails 2in      60 kg  x ₹70 per kg (slab 50 kg+) = ₹4,200
+Hinge 4in            4 pcs x ₹35 per piece            = ₹140
+Copper wire bundle   2      x ₹1,800 per bundle        = ₹3,600
+RETURN Hinge 4in     1 pc  x ₹35 per piece            = -₹35
+                                              Total     ₹8,217.50</code></pre>
+        <p>The nails crossed the 50&nbsp;kg slab, so all 60&nbsp;kg are at ₹70, not just the kilos above fifty. The pipe&rsquo;s cut charge is added after the goods value. The returned hinge subtracts. Every amount is held in whole paise, never a binary fraction.</p>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect a phone or start an emulator, and run:</p>
+<pre tabindex="0"><code>git clone https://github.com/sreenivas-sadhu-prabhakara/hardware-building-material-counter.git
+cd hardware-building-material-counter
+
+flutter pub get
+flutter run                 # on a connected phone or emulator
+
+flutter test                # the pricing, slab, register and reverification rules
+flutter analyze
+
+flutter build apk --release # Android</code></pre>
+
+        <h2>What it stores</h2>
+        <p>One file on the device, holding the price list, the register and the instrument list. There is no account, no server, no sync and no analytics, and the app makes <strong>no network calls at all</strong>. Nothing about your prices, your sales or your customers leaves the device.</p>
+        <p>Because the data is only on the one device, export the register now and then: Settings has a CSV of every bill line you can copy and keep.</p>
+      </div>
+
+      <h2>Features</h2>
+      <div class="featgrid">
+        <div class="feat">
+          <h3>One unit per item</h3>
+          <p>Piece, metre, kilogram or bundle, carried by the item. A bill mixes them and adds up straight.</p>
+        </div>
+        <div class="feat">
+          <h3>Slab and bundle rates</h3>
+          <p>All-units quantity slabs, shown with the slab that applied. Bundles billed per bundle, never silently split into pieces.</p>
+        </div>
+        <div class="feat">
+          <h3>Cuts and returns</h3>
+          <p>A cutting charge on a line, and a return as its own line that subtracts. The total can be a refund.</p>
+        </div>
+        <div class="feat">
+          <h3>A register you can trust</h3>
+          <p>A finalised bill is never edited. A correction is a new bill that replaces it; both are kept, and totals are replayed from the list.</p>
+        </div>
+        <div class="feat">
+          <h3>Whole paise, no drift</h3>
+          <p>Every rate and amount is an integer of paise or centavos; a line is rate times quantity, rounded half up. A long bill never drifts.</p>
+        </div>
+        <div class="feat">
+          <h3>Searchable price list</h3>
+          <p>A long list found by local name, matched with case, spaces and punctuation folded, so &ldquo;G.I. pipe&rdquo; and &ldquo;GI pipe&rdquo; stay one item.</p>
+        </div>
+        <div class="feat">
+          <h3>Reverification reminders</h3>
+          <p>Each scale, weight, measure and tape with its next Legal Metrology due date, overdue ones surfaced loudly.</p>
+        </div>
+        <div class="feat">
+          <h3>Offline, no account</h3>
+          <p>Works in aeroplane mode. Nothing to sign up for, nothing sent anywhere, your CSV backup in your own hands.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> There is <strong>no cloud sync and no backend</strong>. The data lives on one device, so it cannot be opened on a second one, and there is <strong>no automatic backup</strong> &mdash; the manual CSV export is the only backup, and you must remember to take it.</p>
+        <p>It is <strong>not an accounting or GST package</strong>. The receipt is a plain working layout, <strong>not a prescribed statutory tax invoice</strong>, and the app adds no tax. Check it against whatever your trade requires before you rely on it as an invoice.</p>
+        <p>It <strong>does not weigh or measure</strong> and it does not verify an instrument. It bills what you weigh on your own instruments; the weights-and-measures tab is a reminder of reverification dates, not a certificate, and it never declares an instrument compliant or legal.</p>
+        <p>The reverification intervals (24 months for weights, capacity and length measures, tapes, beam scales, counter machines and fuel dispensers; 60 months for storage tanks; 12 months for everything else, under the Legal Metrology (General) Rules 2011 rule 27(2) as amended by G.S.R.&nbsp;905(E) of 18 December 2025) are <strong>a default you can override</strong> with the date on your own certificate. Electronic scales and weighbridges are not named in the 24-month list, so the app reads them as 12 months and marks that &ldquo;check current rules&rdquo;. Statutory figures change &mdash; confirm them before you rely on them.</p>
+        <p>Part of <strong>Open MSME</strong>, a set of open-source tools for micro and small businesses in India and the Philippines. See <a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">all the tools</a>, including the other retail and stock tools, on the hub.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>
